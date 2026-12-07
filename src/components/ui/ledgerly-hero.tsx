@@ -2318,7 +2318,7 @@ const Navbar = () => {
 
             <div className='flex items-center gap-2 sm:gap-4'>
               <a
-                href='#log-in'
+                href='/log-in'
                 className='text-(color:--color-n3-ink) hover:text-(color:--color-n3-accent) hidden px-3 py-2 text-[16px] transition-colors duration-200 sm:block'
               >
                 Log in
@@ -2359,7 +2359,7 @@ const Navbar = () => {
                   {[...NAV_LINKS.map(l => l.label), 'Log in'].map(label => (
                     <li key={label}>
                       <a
-                        href={`#${label.toLowerCase().replace(' ', '-')}`}
+                        href={label === 'Log in' ? '/log-in' : `#${label.toLowerCase().replace(' ', '-')}`}
                         onClick={handleMenuClose}
                         className='text-(color:--color-n3-ink) flex h-12 items-center text-[16px]'
                       >

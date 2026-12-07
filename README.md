@@ -2,6 +2,8 @@
 
 A one-page marketing site for **Ledgerly**, a fictional AI-powered accounting firm, built as a portfolio project.
 
+**Live site:** https://ledgerly-otby.vercel.app
+
 The hero started from a 21st.dev component and was rebuilt around the brand: an isometric stack of five accounting documents (bank statement, ledger, AI bookkeeper, invoice, report) that opens into a five-stage workflow when you hover it.
 
 ## Highlights

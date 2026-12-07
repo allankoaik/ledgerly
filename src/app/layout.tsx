@@ -9,10 +9,26 @@ const onest = Onest({
   weight: ["400", "500", "600"],
 });
 
+const DESCRIPTION =
+  "Ledgerly is an AI-powered accounting firm: daily bookkeeping, reconciliation and forecasting for accounting and finance teams.";
+
 export const metadata: Metadata = {
+  // The live address, so link previews get full image URLs.
+  metadataBase: new URL("https://ledgerly-otby.vercel.app"),
   title: "Ledgerly — Your AI-powered accounting firm",
-  description:
-    "Ledgerly is an AI-powered accounting firm: daily bookkeeping, reconciliation and forecasting for accounting and finance teams.",
+  description: DESCRIPTION,
+  openGraph: {
+    title: "Ledgerly — Your AI-powered accounting firm",
+    description: DESCRIPTION,
+    url: "/",
+    siteName: "Ledgerly",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ledgerly — Your AI-powered accounting firm",
+    description: DESCRIPTION,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
